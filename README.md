@@ -1,4 +1,4 @@
-# superflag-sh
+# Superflag
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,148 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-superflag-sh is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://superflag.sh/
+Superflag provides a feature‑flag platform that lets developers ship code safely by controlling feature rollout, targeting users, and rolling back changes without redeploying. It offers a dashboard, CLI, and HTTP API, supports client‑side SDKs for local evaluation, and includes capabilities like percentage rollouts, kill switches, experiments, and approvals. The service is aimed at product teams needing granular release control and observability over feature flags.
+
+**Areas:** Feature Flags · Developer Tools · SaaS · API · Dashboard
+
+## Superflag on APIs.io
+
+Everything profiled for Superflag is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/superflag-sh/](https://apis.io/providers/superflag-sh/)** — or go straight to one of the APIs or properties below.
+
+### APIs (27)
+
+- [Superflag Advanced Config API](https://apis.io/apis/superflag-sh/superflag-sh-advanced-config-api/) — The Advanced Config API from Superflag — 3 operation(s) for advanced config.
+- [Superflag Apps API](https://apis.io/apis/superflag-sh/superflag-sh-apps-api/) — The Apps API from Superflag — 1 operation(s) for apps.
+- [Superflag Authority API](https://apis.io/apis/superflag-sh/superflag-sh-authority-api/) — The Authority API from Superflag — 5 operation(s) for authority.
+- [Superflag Billing API](https://apis.io/apis/superflag-sh/superflag-sh-billing-api/) — The Billing API from Superflag — 2 operation(s) for billing.
+- [Superflag Changes API](https://apis.io/apis/superflag-sh/superflag-sh-changes-api/) — The Changes API from Superflag — 1 operation(s) for changes.
+- [Superflag Cleanup API](https://apis.io/apis/superflag-sh/superflag-sh-cleanup-api/) — The Cleanup API from Superflag — 1 operation(s) for cleanup.
+- [Superflag Cli Token API](https://apis.io/apis/superflag-sh/superflag-sh-cli-token-api/) — The Cli Token API from Superflag — 1 operation(s) for cli token.
+- [Superflag Config API](https://apis.io/apis/superflag-sh/superflag-sh-config-api/) — The Config API from Superflag — 1 operation(s) for config.
+- [Superflag Config Versions API](https://apis.io/apis/superflag-sh/superflag-sh-config-versions-api/) — The Config Versions API from Superflag — 3 operation(s) for config versions.
+- [Superflag Contract API](https://apis.io/apis/superflag-sh/superflag-sh-contract-api/) — The Contract API from Superflag — 1 operation(s) for contract.
+- [Superflag Evaluate API](https://apis.io/apis/superflag-sh/superflag-sh-evaluate-api/) — The Evaluate API from Superflag — 1 operation(s) for evaluate.
+- [Superflag Events API](https://apis.io/apis/superflag-sh/superflag-sh-events-api/) — The Events API from Superflag — 1 operation(s) for events.
+- [Superflag Experiments API](https://apis.io/apis/superflag-sh/superflag-sh-experiments-api/) — The Experiments API from Superflag — 16 operation(s) for experiments.
+- [Superflag Flags API](https://apis.io/apis/superflag-sh/superflag-sh-flags-api/) — The Flags API from Superflag — 2 operation(s) for flags.
+- [Superflag Holdouts API](https://apis.io/apis/superflag-sh/superflag-sh-holdouts-api/) — The Holdouts API from Superflag — 2 operation(s) for holdouts.
+- [Superflag Insights API](https://apis.io/apis/superflag-sh/superflag-sh-insights-api/) — The Insights API from Superflag — 2 operation(s) for insights.
+- [Superflag Keys API](https://apis.io/apis/superflag-sh/superflag-sh-keys-api/) — The Keys API from Superflag — 1 operation(s) for keys.
+- [Superflag Layers API](https://apis.io/apis/superflag-sh/superflag-sh-layers-api/) — The Layers API from Superflag — 2 operation(s) for layers.
+- [Superflag Metrics API](https://apis.io/apis/superflag-sh/superflag-sh-metrics-api/) — The Metrics API from Superflag — 3 operation(s) for metrics.
+- [Superflag Ofrep API](https://apis.io/apis/superflag-sh/superflag-sh-ofrep-api/) — The Ofrep API from Superflag — 2 operation(s) for ofrep.
+- [Superflag Openapi.json API](https://apis.io/apis/superflag-sh/superflag-sh-openapi-json-api/) — The Openapi.json API from Superflag — 1 operation(s) for openapi.json.
+- [Superflag Public Config API](https://apis.io/apis/superflag-sh/superflag-sh-public-config-api/) — The Public Config API from Superflag — 1 operation(s) for public config.
+- [Superflag Rollbacks API](https://apis.io/apis/superflag-sh/superflag-sh-rollbacks-api/) — The Rollbacks API from Superflag — 2 operation(s) for rollbacks.
+- [Superflag Superflag Control Plane Evaluation And Advanced Configuration API](https://apis.io/apis/superflag-sh/superflag-sh-superflag-control-plane-evaluation-and-advanced-configuration-api-api/) — The Superflag Control Plane Evaluation And Advanced Configuration API API from Superflag — 2 operation(s) for superflag control plane evaluation and…
+- [Superflag Telemetry API](https://apis.io/apis/superflag-sh/superflag-sh-telemetry-api/) — The Telemetry API from Superflag — 7 operation(s) for telemetry.
+- [Superflag Tokens API](https://apis.io/apis/superflag-sh/superflag-sh-tokens-api/) — The Tokens API from Superflag — 2 operation(s) for tokens.
+- [Superflag Open API](https://apis.io/apis/superflag-sh/superflag-sh-open-api-api/) — The Open API API from Superflag — 1 operation(s) for open api.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Superflag Agentic Access](https://apis.io/agentic-access/superflag-sh/superflag-sh-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CapabilityContractResponse](https://apis.io/schemas/superflag-sh/superflag-sh-capability-contract-response/)
+- [ExperimentBaselineCreateRequest](https://apis.io/schemas/superflag-sh/superflag-sh-experiment-baseline-create-request/)
+- [ExperimentCreateRequest](https://apis.io/schemas/superflag-sh/superflag-sh-experiment-create-request/)
+- [ExperimentPowerAnalysisRequest](https://apis.io/schemas/superflag-sh/superflag-sh-experiment-power-analysis-request/)
+- [FlagPatchRequest](https://apis.io/schemas/superflag-sh/superflag-sh-flag-patch-request/)
+- [RolloutPlanApproveRequest](https://apis.io/schemas/superflag-sh/superflag-sh-rollout-plan-approve-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Superflag Sh Context](https://apis.io/jsonld/superflag-sh/superflag-sh-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Superflag API Rules](https://apis.io/rules/superflag-sh/superflag-sh-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Superflag Authentication](https://apis.io/security/superflag-sh/superflag-sh-authentication/)
+- [Superflag Domain Security](https://apis.io/security/superflag-sh/superflag-sh-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://superflag.sh/)
+- [Documentation](https://superflag.sh/docs)
+- [Getting started](https://superflag.sh/docs/quickstart)
+- [API reference](https://superflag.sh/docs/node/api-reference)
+- [Sign up](https://superflag.sh/signup)
+- [Terms of service](https://superflag.sh/terms)
+- [Privacy policy](https://superflag.sh/privacy)
+
+## API Evangelist rating
+
+**Kin Score 50.1** — developing · rubric 0.27.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 59.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 54.0 |
+| Access clarity | 34.2 |
+
+**Agent readiness 60.4** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | yes |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/superflag-sh/](https://apis.io/providers/superflag-sh/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Superflag: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/superflag-sh/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
